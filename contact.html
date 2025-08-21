@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Graphic Designer Portfolio — Your Name</title>
+  <meta name="description" content="Portfolio of a graphic designer: branding, posters, packaging, digital design." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'ui-sans-serif'] },
+          colors: { accent: '#ff7a00' }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-white text-slate-900">
+<header class="sticky top-0 z-50 bg-white border-b border-slate-200">
+  <div class="max-w-5xl mx-auto flex items-center justify-between px-4 py-3">
+    <a href="index.html" class="font-bold text-xl">Your<span class="text-accent">Name</span></a>
+    <nav class="flex gap-6 text-sm">
+      <a href="index.html" class="hover:text-accent">Home</a>
+      <a href="about.html" class="hover:text-accent">About</a>
+      <a href="portfolio.html" class="hover:text-accent">Portfolio</a>
+      <a href="contact.html" class="hover:text-accent">Contact</a>
+    </nav>
+  </div>
+</header>
+<main class="max-w-5xl mx-auto px-4 py-16">
+<section class="max-w-lg mx-auto text-center">
+  <h1 class="text-3xl font-bold mb-6">Contact Me</h1>
+  <p class="mb-6 text-slate-600">Feel free to reach out for collaborations or freelance inquiries.</p>
+  <form action="mailto:your@email.com" method="post" enctype="text/plain" class="grid gap-4">
+    <input type="text" name="name" placeholder="Your Name" required class="border px-4 py-3 rounded-xl">
+    <input type="email" name="email" placeholder="Your Email" required class="border px-4 py-3 rounded-xl">
+    <textarea name="message" rows="5" placeholder="Your Message" required class="border px-4 py-3 rounded-xl"></textarea>
+    <button type="submit" class="bg-accent text-white px-6 py-3 rounded-xl hover:opacity-90">Send Message</button>
+  </form>
+</section></main>
+<footer class="py-6 border-t text-center text-sm text-slate-500">© <span id="year"></span> Your Name — Graphic Designer</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear()</script>
+</body>
+</html>

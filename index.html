@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Graphic Designer Portfolio — Your Name</title>
+  <meta name="description" content="Portfolio of a graphic designer: branding, posters, packaging, digital design." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'ui-sans-serif'] },
+          colors: { accent: '#ff7a00' }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-white text-slate-900">
+<header class="sticky top-0 z-50 bg-white border-b border-slate-200">
+  <div class="max-w-5xl mx-auto flex items-center justify-between px-4 py-3">
+    <a href="index.html" class="font-bold text-xl">Your<span class="text-accent">Name</span></a>
+    <nav class="flex gap-6 text-sm">
+      <a href="index.html" class="hover:text-accent">Home</a>
+      <a href="about.html" class="hover:text-accent">About</a>
+      <a href="portfolio.html" class="hover:text-accent">Portfolio</a>
+      <a href="contact.html" class="hover:text-accent">Contact</a>
+    </nav>
+  </div>
+</header>
+<main class="max-w-5xl mx-auto px-4 py-16">
+<section class="text-center">
+  <h1 class="text-4xl md:text-6xl font-extrabold">Hello, I’m <span class="text-accent">Your Name</span></h1>
+  <p class="mt-4 text-lg text-slate-600">Graphic Designer specializing in branding, print & digital design. Available for freelance and full-time opportunities.</p>
+  <div class="mt-6 flex justify-center gap-4">
+    <a href="portfolio.html" class="bg-accent text-white px-5 py-3 rounded-xl hover:opacity-90">View My Work</a>
+    <a href="contact.html" class="border px-5 py-3 rounded-xl hover:shadow">Contact Me</a>
+  </div>
+</section></main>
+<footer class="py-6 border-t text-center text-sm text-slate-500">© <span id="year"></span> Your Name — Graphic Designer</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear()</script>
+</body>
+</html>
